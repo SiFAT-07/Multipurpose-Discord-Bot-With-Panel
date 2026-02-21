@@ -36,3 +36,4 @@ Production-ready multipurpose Discord bot with a web admin panel.
 
 ## Admin Users
 Create a user record in MongoDB with a bcrypt-hashed password and role `admin` or `super_admin`.
+
